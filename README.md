@@ -1,6 +1,6 @@
 # @tscircuit/routematch
 
-A TypeScript route matcher with Next.js-style dynamic routes, optimized for Bun runtime.
+A TypeScript route matcher with Next.js-style dynamic routes
 
 ## Features
 
